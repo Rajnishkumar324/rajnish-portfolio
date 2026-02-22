@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajnish Kumar Gupta - AI/ML Engineer | Portfolio</title>
+    <meta name="description" content="AI/ML Engineer Portfolio - Rajnish Kumar Gupta">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+
+    <nav class="navbar">
+        <div class="logo">RKG<span>.AI</span></div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#research">Research</a>
+            <a href="#certifications">Certificates</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content blur-card reveal">
+                <h1 class="glitch" data-text="Rajnish Kumar Gupta">Rajnish Kumar Gupta</h1>
+                <h2>AI/ML Engineer | Intelligent Systems Builder</h2>
+                <p class="tagline">Innovating through data, architecting intelligent solutions, and building the future of AI.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="https://drive.google.com/file/d/1ADju7nnC0OX7MiCZ1rLzI_c97kOdcHcp/view?usp=sharing" target="_blank" class="btn btn-secondary"><i class="fas fa-download"></i> Download CV</a>
+                    <a href="#contact" class="btn btn-outline">Contact</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about section-padding">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-container">
+                <div class="about-text blur-card reveal">
+                    <p>I am an ambitious AI/ML Engineer passionate about leveraging data to solve complex problems and build intelligent systems. I thrive at the intersection of machine learning, software engineering, and innovative research.</p>
+                    <p>With a strong foundation in Computer Science and Engineering, I am constantly exploring new technologies in AI, participating in hackathons, and contributing to impactful projects that bridge the gap between theoretical research and practical applications.</p>
+                    
+                    <h3>Education</h3>
+                    <div class="education-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Bachelor of Technology - Computer Science and Engineering</h4>
+                                <h5>Lovely Professional University <span>| Aug 2023 - Present</span></h5>
+                                <p>CGPA: 5.6</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Intermediate</h4>
+                                <h5>Amnour RA Inter College, Amnour <span>| Mar 2021 - Mar 2023</span></h5>
+                                <p>Percentage: 74%</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Matriculation</h4>
+                                <h5>ACME Public School, Sonbarsa <span>| Mar 2019 - Mar 2020</span></h5>
+                                <p>Percentage: 63%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding">
+            <h2 class="section-title">Technical <span>Capabilities</span></h2>
+            <div class="skills-grid">
+                <div class="skill-category blur-card reveal">
+                    <h3><i class="fas fa-code"></i> Programming</h3>
+                    <div class="skill-list">
+                        <div class="skill-item"><span>Python</span><div class="skill-bar"><div class="fill" data-width="90%"></div></div></div>
+                        <div class="skill-item"><span>C++</span><div class="skill-bar"><div class="fill" data-width="85%"></div></div></div>
+                        <div class="skill-item"><span>C</span><div class="skill-bar"><div class="fill" data-width="80%"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category blur-card reveal" style="transition-delay: 0.1s">
+                    <h3><i class="fas fa-brain"></i> AI & ML</h3>
+                    <div class="skill-list">
+                        <div class="skill-item"><span>Machine Learning</span><div class="skill-bar"><div class="fill" data-width="85%"></div></div></div>
+                        <div class="skill-item"><span>Deep Learning</span><div class="skill-bar"><div class="fill" data-width="75%"></div></div></div>
+                        <div class="skill-item"><span>NLP (TF-IDF)</span><div class="skill-bar"><div class="fill" data-width="80%"></div></div></div>
+                        <div class="skill-item"><span>Clustering (K-Means)</span><div class="skill-bar"><div class="fill" data-width="85%"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category blur-card reveal" style="transition-delay: 0.2s">
+                    <h3><i class="fas fa-laptop-code"></i> Web Dev & Tools</h3>
+                    <div class="skill-list">
+                        <div class="skill-item"><span>HTML/CSS/JS</span><div class="skill-bar"><div class="fill" data-width="80%"></div></div></div>
+                        <div class="skill-item"><span>Streamlit</span><div class="skill-bar"><div class="fill" data-width="85%"></div></div></div>
+                        <div class="skill-item"><span>Jupyter Notebook</span><div class="skill-bar"><div class="fill" data-width="90%"></div></div></div>
+                        <div class="skill-item"><span>Git/GitHub</span><div class="skill-bar"><div class="fill" data-width="85%"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding">
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <div class="project-grid">
+                <div class="project-card blur-card reveal">
+                    <div class="project-content">
+                        <h3>AI Personalized Language Tutor</h3>
+                        <p class="project-desc">An intelligent language tutoring system leveraging AI to provide personalized learning experiences.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>AI</span><span>NLP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/harshagrl/AI-Personalized-Language-Tutor" target="_blank" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card blur-card reveal" style="transition-delay: 0.1s">
+                    <div class="project-content">
+                        <h3>Online Mentor Platform</h3>
+                        <p class="project-desc">ML-powered mentor-mentee matching platform using EDA and K-Means clustering. Integrated into a web application using Streamlit.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Streamlit</span><span>K-Means</span><span>TF-IDF</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Rajnishkumar324" target="_blank" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card blur-card reveal" style="transition-delay: 0.2s">
+                    <div class="project-content">
+                        <h3>Real-Time Process Monitoring Dashboard</h3>
+                        <p class="project-desc">ML-powered price comparison platform using regression and clustering to analyze product data across multiple e-commerce sites.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Regression</span><span>Clustering</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Rajnishkumar324" target="_blank" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card blur-card reveal" style="transition-delay: 0.3s">
+                    <div class="project-content">
+                        <h3>Ping-Pong Game</h3>
+                        <p class="project-desc">A classic Ping-Pong game implementation demonstrating logical programming and event handling.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Game Dev</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Rajnishkumar324/Ping---Pong-Game" target="_blank" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card blur-card reveal" style="transition-delay: 0.4s">
+                    <div class="project-content">
+                        <h3>Renewable Energy Data Analysis</h3>
+                        <p class="project-desc">A data analysis project focused on renewable energy metrics and trends.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Data Analysis</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Rajnishkumar324/Renewable_energy" target="_blank" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Section -->
+        <section id="research" class="research section-padding">
+            <h2 class="section-title">Academic <span>Research</span></h2>
+            <div class="project-grid">
+                <div class="project-card blur-card reveal">
+                    <div class="project-content">
+                        <h3>Optimizing Language Models for Education</h3>
+                        <p class="project-desc">A study on personalizing NLP models to adapt to individual student learning paces, improving retention.</p>
+                        <div class="tech-stack">
+                            <span>Status: Published</span><span>Area: NLP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card blur-card reveal" style="transition-delay: 0.1s">
+                    <div class="project-content">
+                        <h3>Advanced Clustering Techniques in E-Commerce</h3>
+                        <p class="project-desc">Analyzing customer behavior and price comparisons utilizing K-Means on large datasets.</p>
+                        <div class="tech-stack">
+                            <span>Status: Under Review</span><span>Area: Machine Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Training -->
+        <section id="certifications" class="certifications section-padding">
+            <h2 class="section-title">Certifications & <span>Training</span></h2>
+            <div class="cert-grid">
+                <div class="cert-card blur-card reveal">
+                    <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Mastering C and C++ Programming</h3>
+                    <p>Industry Training in C and C++ covering OOP, STL, and 50+ DSA solutions.</p>
+                    <span class="cert-date">Jun 2025 - Jul 2025</span>
+                </div>
+                <div class="cert-card blur-card reveal" style="transition-delay: 0.1s">
+                    <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Introduction to Python</h3>
+                    <span class="cert-date">Feb 2024</span>
+                </div>
+                <div class="cert-card blur-card reveal" style="transition-delay: 0.2s">
+                    <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Passive Income by Making (Udemy)</h3>
+                    <span class="cert-date">Nov 2023</span>
+                </div>
+            </div>
+            <div class="text-center mt-4 reveal">
+                <a href="https://drive.google.com/drive/folders/1hxSDpMPN0hFxvxqmtufgCFI78V0Kn_Ad?usp=sharing" target="_blank" class="btn btn-primary"><i class="fas fa-folder-open"></i> Full Certificates Drive</a>
+            </div>
+        </section>
+
+        <!-- Extracurricular & Hackathons -->
+        <section id="extracurricular" class="extracurricular section-padding">
+            <h2 class="section-title">Activities & <span>Hackathons</span></h2>
+            <div class="timeline-container">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content blur-card">
+                        <h4>Community Development</h4>
+                        <span class="cert-date">September 2025</span>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content blur-card">
+                        <h4>Board Infinity Hackathon</h4>
+                        <span class="cert-date">April 2024</span>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content blur-card">
+                        <h4>Cricket Tournament</h4>
+                        <span class="cert-date">November 2023</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Roadmap / Vision -->
+        <section id="vision" class="vision section-padding">
+            <h2 class="section-title">Vision & <span>Roadmap</span></h2>
+            <div class="vision-content blur-card reveal">
+                <p class="vision-statement">"To build scalable, intelligent systems that drive innovation and solve real-world problems through advanced machine learning and data engineering."</p>
+                <div class="roadmap-grid">
+                    <div class="roadmap-item">
+                        <i class="fas fa-rocket"></i>
+                        <h4>AI SaaS Product</h4>
+                        <p>Developing a scalable AI service for automated data insights.</p>
+                    </div>
+                    <div class="roadmap-item">
+                        <i class="fas fa-cubes"></i>
+                        <h4>Open-Source ML Toolkit</h4>
+                        <p>Contributing robust, reusable AI components to the community.</p>
+                    </div>
+                    <div class="roadmap-item">
+                        <i class="fas fa-microscope"></i>
+                        <h4>Research Collaboration</h4>
+                        <p>Publishing findings in applied deep learning architectures.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <h2 class="section-title">Initialize <span>Connection</span></h2>
+            <div class="contact-container blur-card reveal">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Open for collaborations, research opportunities, and exciting projects.</p>
+                    <div class="contact-links">
+                        <a href="mailto:rajnishgupta381@gmail.com" class="contact-link"><i class="fas fa-envelope"></i> rajnishgupta381@gmail.com</a>
+                        <a href="tel:+918510944751" class="contact-link"><i class="fas fa-phone"></i> +91 8510944751</a>
+                        <a href="http://linkedin.com/in/rajnishgupta381/" target="_blank" class="contact-link"><i class="fab fa-linkedin"></i> LinkedIn Profile</a>
+                        <a href="https://github.com/Rajnishkumar324" target="_blank" class="contact-link"><i class="fab fa-github"></i> GitHub Profile</a>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Transmission Initiated. Thank you!');">
+                    <div class="form-group">
+                        <input type="text" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">RKG<span>.AI</span></div>
+            <div class="social-icons">
+                <a href="http://linkedin.com/in/rajnishgupta381/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/Rajnishkumar324" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:rajnishgupta381@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p>&copy; 2026 Rajnish Kumar Gupta. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
